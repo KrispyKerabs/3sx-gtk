@@ -1,0 +1,14 @@
+prefix=/home/awwab/3sx/third_party/ffmpeg/build
+exec_prefix=${prefix}
+libdir=/home/awwab/3sx/third_party/ffmpeg/build/lib
+includedir=/home/awwab/3sx/third_party/ffmpeg/build/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 60.8.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil 
+Libs.private: -lm -latomic -pthread
+Cflags: -I${includedir}

@@ -1,0 +1,12 @@
+prefix=/home/awwab/3sx/third_party/libcdio/build
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+libiconv=
+
+Name: libiso9660
+Description: ISO-9660 library of libcdio
+Version: 2.3.0
+Requires: libcdio 
+Libs: -L${libdir} -liso9660  -lcdio
+Cflags: -I${includedir}

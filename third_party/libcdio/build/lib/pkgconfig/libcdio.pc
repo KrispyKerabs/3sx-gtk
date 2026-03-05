@@ -1,0 +1,11 @@
+prefix=/home/awwab/3sx/third_party/libcdio/build
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libcdio
+Description: Portable CD-ROM I/O library
+Version: 2.3.0
+#Requires: glib-2.0 
+Libs: -L${libdir} -lcdio  -lm  
+Cflags: -I${includedir}

@@ -1,0 +1,14 @@
+prefix=/home/awwab/3sx/third_party/ffmpeg/build
+exec_prefix=${prefix}
+libdir=/home/awwab/3sx/third_party/ffmpeg/build/lib
+includedir=/home/awwab/3sx/third_party/ffmpeg/build/include
+
+Name: libavformat
+Description: FFmpeg container format library
+Version: 62.3.100
+Requires: 
+Requires.private: libavcodec >= 62.11.100, libavutil >= 60.8.100
+Conflicts:
+Libs: -L${libdir}  -lavformat 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}

@@ -1,0 +1,11 @@
+prefix=/home/awwab/3sx/third_party/libcdio/build
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libudf
+Description: UDF library of libcdio
+Version: 2.3.0
+Requires: libcdio 
+Libs: -L${libdir} -ludf -lcdio
+Cflags: -I${includedir}
